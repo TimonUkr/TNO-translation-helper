@@ -4560,6 +4560,14 @@
         "note": "",
         "t": "2026-11-26T00:06:23",
         "to": "translated"
+      },
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T23:20:15",
+        "to": "translated"
       }
     ],
     "TNO_Cultures_l_english.yml:var_nationality.8": [
@@ -4572,6 +4580,86 @@
         "to": "translated"
       }
     ],
+    "TNO_Cultures_l_english.yml:var_nationality.82": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T23:20:15",
+        "to": "translated"
+      }
+    ],
+    "TNO_Cultures_l_english.yml:var_nationality.83": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T23:20:15",
+        "to": "translated"
+      }
+    ],
+    "TNO_Cultures_l_english.yml:var_nationality.84": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T23:20:15",
+        "to": "translated"
+      }
+    ],
+    "TNO_Cultures_l_english.yml:var_nationality.85": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T23:20:15",
+        "to": "translated"
+      }
+    ],
+    "TNO_Cultures_l_english.yml:var_nationality.86": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T23:20:15",
+        "to": "translated"
+      }
+    ],
+    "TNO_Cultures_l_english.yml:var_nationality.87": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T23:20:15",
+        "to": "translated"
+      }
+    ],
+    "TNO_Cultures_l_english.yml:var_nationality.88": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T23:20:15",
+        "to": "translated"
+      }
+    ],
+    "TNO_Cultures_l_english.yml:var_nationality.89": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T23:20:15",
+        "to": "translated"
+      }
+    ],
     "TNO_Cultures_l_english.yml:var_nationality.9": [
       {
         "action": "переклад виправлено",
@@ -4579,6 +4667,34 @@
         "from": "translated",
         "note": "",
         "t": "2026-11-09T19:24:09",
+        "to": "translated"
+      }
+    ],
+    "TNO_Cultures_l_english.yml:var_nationality.90": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T23:20:15",
+        "to": "translated"
+      },
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-29T00:04:47",
+        "to": "translated"
+      }
+    ],
+    "TNO_Cultures_l_english.yml:var_nationality.91": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-29T00:07:09",
         "to": "translated"
       }
     ],
@@ -22140,6 +22256,106 @@
         "to": "approved"
       }
     ],
+    "core_l_english.yml:BROWSER_DISCORD": [
+      {
+        "action": "затверджено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T19:20:45",
+        "to": "approved"
+      }
+    ],
+    "core_l_english.yml:BROWSER_REDDIT": [
+      {
+        "action": "затверджено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T19:20:32",
+        "to": "approved"
+      }
+    ],
+    "core_l_english.yml:BROWSER_TVTROPES": [
+      {
+        "action": "затверджено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T19:20:30",
+        "to": "approved"
+      }
+    ],
+    "core_l_english.yml:CONFIRMDELETETEXT_HQ_WITHDRAW_LINE": [
+      {
+        "action": "затверджено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T19:36:01",
+        "to": "approved"
+      }
+    ],
+    "core_l_english.yml:CONFIRMUNASSIGN_HQ_WITHDRAW_LINE": [
+      {
+        "action": "затверджено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T19:36:12",
+        "to": "approved"
+      }
+    ],
+    "core_l_english.yml:CONVEYOR_ASSIGN_LOCATION_SELECT_AREA": [
+      {
+        "action": "затверджено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T19:36:59",
+        "to": "approved"
+      }
+    ],
+    "core_l_english.yml:CONVEYOR_ASSIGN_LOCATION_SELECT_HOME_AREA": [
+      {
+        "action": "затверджено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T19:37:01",
+        "to": "approved"
+      }
+    ],
+    "core_l_english.yml:CONVEYOR_ASSIGN_ORDER_SELECT_AREA": [
+      {
+        "action": "затверджено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T19:37:07",
+        "to": "approved"
+      }
+    ],
+    "core_l_english.yml:FOCUS_FILTER_TOOLTIP": [
+      {
+        "action": "затверджено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T19:37:20",
+        "to": "approved"
+      }
+    ],
+    "core_l_english.yml:FOCUS_SEARCH_TOOLTIP": [
+      {
+        "action": "затверджено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T19:37:18",
+        "to": "approved"
+      }
+    ],
     "core_l_english.yml:KEYBIND": [
       {
         "action": "затверджено",
@@ -22206,6 +22422,16 @@
         "note": "",
         "t": "2026-11-23T18:04:35",
         "to": "translated"
+      }
+    ],
+    "core_l_english.yml:PROV_TOOLTIP_TEMPERATURE": [
+      {
+        "action": "затверджено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T19:20:40",
+        "to": "approved"
       }
     ],
     "core_l_english.yml:RAILWAY_IN_COOLDOWN": [
@@ -22305,6 +22531,86 @@
         "from": "translated",
         "note": "",
         "t": "2026-11-23T18:03:41",
+        "to": "approved"
+      }
+    ],
+    "core_l_english.yml:UNITS_VIEW_BTN_AREA_DEFENSE": [
+      {
+        "action": "затверджено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T19:36:53",
+        "to": "approved"
+      }
+    ],
+    "core_l_english.yml:UNITS_VIEW_BTN_DELETE_ORDER": [
+      {
+        "action": "затверджено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T19:36:24",
+        "to": "approved"
+      }
+    ],
+    "core_l_english.yml:UNITS_VIEW_BTN_DRAW_DEFENCE": [
+      {
+        "action": "затверджено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T19:36:46",
+        "to": "approved"
+      }
+    ],
+    "core_l_english.yml:UNITS_VIEW_BTN_DRAW_DEFENCE_ARMY_GROUP": [
+      {
+        "action": "затверджено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T19:36:48",
+        "to": "approved"
+      }
+    ],
+    "core_l_english.yml:UNITS_VIEW_BTN_DRAW_FALLBACK": [
+      {
+        "action": "затверджено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T19:36:51",
+        "to": "approved"
+      }
+    ],
+    "core_l_english.yml:UNITS_VIEW_BTN_DRAW_OFFENCE": [
+      {
+        "action": "затверджено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T19:36:40",
+        "to": "approved"
+      }
+    ],
+    "core_l_english.yml:UNITS_VIEW_BTN_DRAW_PARADROP": [
+      {
+        "action": "затверджено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T19:36:56",
+        "to": "approved"
+      }
+    ],
+    "core_l_english.yml:UNITS_VIEW_BTN_RESHAPE": [
+      {
+        "action": "затверджено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-28T19:36:38",
         "to": "approved"
       }
     ],
@@ -39134,11 +39440,11 @@
       "author": "person_001",
       "editor": null,
       "en_hash": "0829f153db40",
-      "last_modified": "2026-11-26T00:06:23",
+      "last_modified": "2026-11-28T23:20:15",
       "last_reviewed": null,
       "status": "translated",
       "translator": null,
-      "ua_hash": "9cd20dc355bd"
+      "ua_hash": "328bd3e5f949"
     },
     "TNO_Cultures_l_english.yml:var_nationality.8": {
       "author": "person_001",
@@ -39150,6 +39456,86 @@
       "translator": null,
       "ua_hash": "fea629604e9d"
     },
+    "TNO_Cultures_l_english.yml:var_nationality.82": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "7a0d40e07ea8",
+      "last_modified": "2026-11-28T23:20:15",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "0b769a464d49"
+    },
+    "TNO_Cultures_l_english.yml:var_nationality.83": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "cdf53961e639",
+      "last_modified": "2026-11-28T23:20:15",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "07dd89e21414"
+    },
+    "TNO_Cultures_l_english.yml:var_nationality.84": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "3a9fbde84869",
+      "last_modified": "2026-11-28T23:20:15",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "5ea592e5bab1"
+    },
+    "TNO_Cultures_l_english.yml:var_nationality.85": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "b86083fb061a",
+      "last_modified": "2026-11-28T23:20:15",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "50c308232380"
+    },
+    "TNO_Cultures_l_english.yml:var_nationality.86": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "901b4d88799a",
+      "last_modified": "2026-11-28T23:20:15",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "225b2c80a05c"
+    },
+    "TNO_Cultures_l_english.yml:var_nationality.87": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "1b691e9fcbe3",
+      "last_modified": "2026-11-28T23:20:15",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "ebed95d4b7fd"
+    },
+    "TNO_Cultures_l_english.yml:var_nationality.88": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "582b0ac45076",
+      "last_modified": "2026-11-28T23:20:15",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "f9227121dce0"
+    },
+    "TNO_Cultures_l_english.yml:var_nationality.89": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "b727a5753f09",
+      "last_modified": "2026-11-28T23:20:15",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "5fc2d1103a95"
+    },
     "TNO_Cultures_l_english.yml:var_nationality.9": {
       "author": "person_001",
       "editor": null,
@@ -39159,6 +39545,26 @@
       "status": "translated",
       "translator": null,
       "ua_hash": "5bd8eba8e4f1"
+    },
+    "TNO_Cultures_l_english.yml:var_nationality.90": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "9c2757e0c9a5",
+      "last_modified": "2026-11-29T00:04:47",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "053bb9ae6b32"
+    },
+    "TNO_Cultures_l_english.yml:var_nationality.91": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "41f6a93e72b8",
+      "last_modified": "2026-11-29T00:07:09",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "68386584f93d"
     },
     "TNO_Dahomey_l_english.yml:POLITICS_JEAN_BAPTISTE_HACHEME_DESC": {
       "author": "person_002",
@@ -55438,6 +55844,126 @@
       "translator": null,
       "ua_hash": "541cc9fd1a71"
     },
+    "core_l_english.yml:BROWSER_DISCORD": {
+      "approved_at": "2026-11-28T19:20:45",
+      "approved_by": "person_001",
+      "editor": null,
+      "en_hash": "bccc14ee7da1",
+      "last_modified": "2026-11-28T19:20:45",
+      "last_reviewed": "2026-11-28T19:20:45",
+      "reviewed_by": "person_001",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "bccc14ee7da1"
+    },
+    "core_l_english.yml:BROWSER_REDDIT": {
+      "approved_at": "2026-11-28T19:20:32",
+      "approved_by": "person_001",
+      "editor": null,
+      "en_hash": "4af26436ae9d",
+      "last_modified": "2026-11-28T19:20:32",
+      "last_reviewed": "2026-11-28T19:20:32",
+      "reviewed_by": "person_001",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "4af26436ae9d"
+    },
+    "core_l_english.yml:BROWSER_TVTROPES": {
+      "approved_at": "2026-11-28T19:20:30",
+      "approved_by": "person_001",
+      "editor": null,
+      "en_hash": "7daf4e26007e",
+      "last_modified": "2026-11-28T19:20:30",
+      "last_reviewed": "2026-11-28T19:20:30",
+      "reviewed_by": "person_001",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "7daf4e26007e"
+    },
+    "core_l_english.yml:CONFIRMDELETETEXT_HQ_WITHDRAW_LINE": {
+      "approved_at": "2026-11-28T19:36:01",
+      "approved_by": "person_001",
+      "editor": null,
+      "en_hash": "1e9bb959eee1",
+      "last_modified": "2026-11-28T19:36:01",
+      "last_reviewed": "2026-11-28T19:36:01",
+      "reviewed_by": "person_001",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "01a5cab72395"
+    },
+    "core_l_english.yml:CONFIRMUNASSIGN_HQ_WITHDRAW_LINE": {
+      "approved_at": "2026-11-28T19:36:12",
+      "approved_by": "person_001",
+      "editor": null,
+      "en_hash": "4a3abd768867",
+      "last_modified": "2026-11-28T19:36:12",
+      "last_reviewed": "2026-11-28T19:36:12",
+      "reviewed_by": "person_001",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "de08ec7b24d5"
+    },
+    "core_l_english.yml:CONVEYOR_ASSIGN_LOCATION_SELECT_AREA": {
+      "approved_at": "2026-11-28T19:36:59",
+      "approved_by": "person_001",
+      "editor": null,
+      "en_hash": "62553adca7ee",
+      "last_modified": "2026-11-28T19:36:59",
+      "last_reviewed": "2026-11-28T19:36:59",
+      "reviewed_by": "person_001",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "c2c59bd7802c"
+    },
+    "core_l_english.yml:CONVEYOR_ASSIGN_LOCATION_SELECT_HOME_AREA": {
+      "approved_at": "2026-11-28T19:37:01",
+      "approved_by": "person_001",
+      "editor": null,
+      "en_hash": "8a9ea0f1e697",
+      "last_modified": "2026-11-28T19:37:01",
+      "last_reviewed": "2026-11-28T19:37:01",
+      "reviewed_by": "person_001",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "e2b8431f16f7"
+    },
+    "core_l_english.yml:CONVEYOR_ASSIGN_ORDER_SELECT_AREA": {
+      "approved_at": "2026-11-28T19:37:07",
+      "approved_by": "person_001",
+      "editor": null,
+      "en_hash": "755a151d5ac0",
+      "last_modified": "2026-11-28T19:37:07",
+      "last_reviewed": "2026-11-28T19:37:07",
+      "reviewed_by": "person_001",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "6a1bcb0847f9"
+    },
+    "core_l_english.yml:FOCUS_FILTER_TOOLTIP": {
+      "approved_at": "2026-11-28T19:37:20",
+      "approved_by": "person_001",
+      "editor": null,
+      "en_hash": "c31f66ed95e1",
+      "last_modified": "2026-11-28T19:37:20",
+      "last_reviewed": "2026-11-28T19:37:20",
+      "reviewed_by": "person_001",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "cfa97f1eb964"
+    },
+    "core_l_english.yml:FOCUS_SEARCH_TOOLTIP": {
+      "approved_at": "2026-11-28T19:37:18",
+      "approved_by": "person_001",
+      "editor": null,
+      "en_hash": "500951b08db8",
+      "last_modified": "2026-11-28T19:37:18",
+      "last_reviewed": "2026-11-28T19:37:18",
+      "reviewed_by": "person_001",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "f92f0c7e3d77"
+    },
     "core_l_english.yml:KEYBIND": {
       "approved_at": "2026-11-23T18:04:17",
       "approved_by": "person_001",
@@ -55504,6 +56030,18 @@
       "status": "translated",
       "translator": null,
       "ua_hash": "660cf732a2a3"
+    },
+    "core_l_english.yml:PROV_TOOLTIP_TEMPERATURE": {
+      "approved_at": "2026-11-28T19:20:40",
+      "approved_by": "person_001",
+      "editor": null,
+      "en_hash": "724d862a011c",
+      "last_modified": "2026-11-28T19:20:40",
+      "last_reviewed": "2026-11-28T19:20:40",
+      "reviewed_by": "person_001",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "724d862a011c"
     },
     "core_l_english.yml:RAILWAY_IN_COOLDOWN": {
       "approved_at": "2026-11-13T18:42:16",
@@ -55581,6 +56119,102 @@
       "status": "approved",
       "translator": null,
       "ua_hash": "f4d7e2cb5cac"
+    },
+    "core_l_english.yml:UNITS_VIEW_BTN_AREA_DEFENSE": {
+      "approved_at": "2026-11-28T19:36:53",
+      "approved_by": "person_001",
+      "editor": null,
+      "en_hash": "3b079131ef9c",
+      "last_modified": "2026-11-28T19:36:53",
+      "last_reviewed": "2026-11-28T19:36:53",
+      "reviewed_by": "person_001",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "7a0bc566dd1c"
+    },
+    "core_l_english.yml:UNITS_VIEW_BTN_DELETE_ORDER": {
+      "approved_at": "2026-11-28T19:36:24",
+      "approved_by": "person_001",
+      "editor": null,
+      "en_hash": "edf84708343b",
+      "last_modified": "2026-11-28T19:36:24",
+      "last_reviewed": "2026-11-28T19:36:24",
+      "reviewed_by": "person_001",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "165660edd1f7"
+    },
+    "core_l_english.yml:UNITS_VIEW_BTN_DRAW_DEFENCE": {
+      "approved_at": "2026-11-28T19:36:46",
+      "approved_by": "person_001",
+      "editor": null,
+      "en_hash": "2b7346737c6e",
+      "last_modified": "2026-11-28T19:36:46",
+      "last_reviewed": "2026-11-28T19:36:46",
+      "reviewed_by": "person_001",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "33eed595bbdc"
+    },
+    "core_l_english.yml:UNITS_VIEW_BTN_DRAW_DEFENCE_ARMY_GROUP": {
+      "approved_at": "2026-11-28T19:36:48",
+      "approved_by": "person_001",
+      "editor": null,
+      "en_hash": "49d5b40e124c",
+      "last_modified": "2026-11-28T19:36:48",
+      "last_reviewed": "2026-11-28T19:36:48",
+      "reviewed_by": "person_001",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "2456c2b79a62"
+    },
+    "core_l_english.yml:UNITS_VIEW_BTN_DRAW_FALLBACK": {
+      "approved_at": "2026-11-28T19:36:51",
+      "approved_by": "person_001",
+      "editor": null,
+      "en_hash": "de1c5b0c1428",
+      "last_modified": "2026-11-28T19:36:51",
+      "last_reviewed": "2026-11-28T19:36:51",
+      "reviewed_by": "person_001",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "94134ecf462d"
+    },
+    "core_l_english.yml:UNITS_VIEW_BTN_DRAW_OFFENCE": {
+      "approved_at": "2026-11-28T19:36:40",
+      "approved_by": "person_001",
+      "editor": null,
+      "en_hash": "df4651566314",
+      "last_modified": "2026-11-28T19:36:40",
+      "last_reviewed": "2026-11-28T19:36:40",
+      "reviewed_by": "person_001",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "7f368ef20d33"
+    },
+    "core_l_english.yml:UNITS_VIEW_BTN_DRAW_PARADROP": {
+      "approved_at": "2026-11-28T19:36:56",
+      "approved_by": "person_001",
+      "editor": null,
+      "en_hash": "5ed31c1e637b",
+      "last_modified": "2026-11-28T19:36:56",
+      "last_reviewed": "2026-11-28T19:36:56",
+      "reviewed_by": "person_001",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "94517f24a7e1"
+    },
+    "core_l_english.yml:UNITS_VIEW_BTN_RESHAPE": {
+      "approved_at": "2026-11-28T19:36:38",
+      "approved_by": "person_001",
+      "editor": null,
+      "en_hash": "43c6156632b7",
+      "last_modified": "2026-11-28T19:36:38",
+      "last_reviewed": "2026-11-28T19:36:38",
+      "reviewed_by": "person_001",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "22022b20e38c"
     },
     "core_l_english.yml:UNIT_BUTTON_EDIT_ACTION": {
       "approved_at": "2026-11-21T00:19:01",
