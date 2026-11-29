@@ -1,5 +1,12 @@
 {
   "files": {
+    "TNO_Africa_Mandate_l_english.yml": {
+      "editors": [],
+      "last_checked": null,
+      "manual_status": null,
+      "technical_state": "unknown",
+      "translators": []
+    },
     "TNO_Algeria_l_english.yml": {
       "editors": [],
       "last_checked": null,
@@ -64,6 +71,13 @@
       "translators": []
     },
     "TNO_West_Russia_l_english.yml": {
+      "editors": [],
+      "last_checked": null,
+      "manual_status": null,
+      "technical_state": "unknown",
+      "translators": []
+    },
+    "TNO_Yunnan_l_english.yml": {
       "editors": [],
       "last_checked": null,
       "manual_status": null,
@@ -3948,6 +3962,66 @@
   "glossary": [],
   "group_assign": {},
   "history": {
+    "TNO_Africa_Mandate_l_english.yml:OFN_AFRICA_MANDATE_FINAL_BLOW_tt": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-29T17:53:41",
+        "to": "translated"
+      }
+    ],
+    "TNO_Africa_Mandate_l_english.yml:OFN_AFRICA_MANDATE_temporary_command_CAR_desc": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-29T17:53:41",
+        "to": "translated"
+      }
+    ],
+    "TNO_Africa_Mandate_l_english.yml:OFN_AFRICA_MANDATE_temporary_command_desc": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-29T17:53:41",
+        "to": "translated"
+      }
+    ],
+    "TNO_Africa_Mandate_l_english.yml:OFN_AFR_DECOL_ANG.4.desc": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-29T17:53:41",
+        "to": "translated"
+      }
+    ],
+    "TNO_Africa_Mandate_l_english.yml:OFN_AFR_DECOL_COG.7.desc": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-29T17:54:57",
+        "to": "translated"
+      }
+    ],
+    "TNO_Africa_Mandate_l_english.yml:OFN_AFR_DECOL_MZB.2.a": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-29T17:53:41",
+        "to": "translated"
+      }
+    ],
     "TNO_Algeria_l_english.yml:ALG": [
       {
         "action": "затверджено",
@@ -5338,6 +5412,24 @@
         "note": "",
         "t": "2026-11-22T02:10:59",
         "to": "translated"
+      }
+    ],
+    "TNO_Yunnan_l_english.yml:POLITICS_LU_HAN_DESC_2": [
+      {
+        "action": "відхилено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-11-29T12:41:18",
+        "to": "rejected"
+      },
+      {
+        "action": "відхилено",
+        "by": "person_001",
+        "from": "rejected",
+        "note": "",
+        "t": "2026-11-29T12:41:25",
+        "to": "rejected"
       }
     ],
     "TNO_victory_points_l_english.yml:VICTORY_POINTS_10001_ind": [
@@ -38926,6 +39018,66 @@
     ]
   },
   "keys": {
+    "TNO_Africa_Mandate_l_english.yml:OFN_AFRICA_MANDATE_FINAL_BLOW_tt": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "59cbd77808ca",
+      "last_modified": "2026-11-29T17:53:41",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "e0174ce98eb9"
+    },
+    "TNO_Africa_Mandate_l_english.yml:OFN_AFRICA_MANDATE_temporary_command_CAR_desc": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "b48e04e52fff",
+      "last_modified": "2026-11-29T17:53:41",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "0c1eee2f5984"
+    },
+    "TNO_Africa_Mandate_l_english.yml:OFN_AFRICA_MANDATE_temporary_command_desc": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "ac5dd93a7b06",
+      "last_modified": "2026-11-29T17:53:41",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "0d82ed544a71"
+    },
+    "TNO_Africa_Mandate_l_english.yml:OFN_AFR_DECOL_ANG.4.desc": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "e8da84cf4a4e",
+      "last_modified": "2026-11-29T17:53:41",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "1aae52ec57bf"
+    },
+    "TNO_Africa_Mandate_l_english.yml:OFN_AFR_DECOL_COG.7.desc": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "ac381e7eceb3",
+      "last_modified": "2026-11-29T17:54:57",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "40a2e61b1370"
+    },
+    "TNO_Africa_Mandate_l_english.yml:OFN_AFR_DECOL_MZB.2.a": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "905d8915e42a",
+      "last_modified": "2026-11-29T17:53:41",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "bea425fa9e07"
+    },
     "TNO_Algeria_l_english.yml:ALG": {
       "approved_at": "2026-11-13T18:29:38",
       "approved_by": "person_002",
@@ -40156,6 +40308,16 @@
       "status": "translated",
       "translator": null,
       "ua_hash": "a99deea587d2"
+    },
+    "TNO_Yunnan_l_english.yml:POLITICS_LU_HAN_DESC_2": {
+      "editor": null,
+      "en_hash": "524aebaad07c",
+      "last_modified": "2026-11-29T12:41:25",
+      "last_reviewed": "2026-11-29T12:41:25",
+      "reviewed_by": "person_001",
+      "status": "rejected",
+      "translator": null,
+      "ua_hash": "524aebaad07c"
     },
     "TNO_victory_points_l_english.yml:VICTORY_POINTS_10001_ind": {
       "author": "person_001",
