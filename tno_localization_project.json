@@ -1,5 +1,4 @@
 {
-  "banned": [],
   "files": {
     "TNO_Africa_Mandate_l_english.yml": {
       "editors": [],
@@ -28494,6 +28493,26 @@
         "note": "",
         "t": "2026-11-20T18:42:24",
         "to": "approved"
+      }
+    ],
+    "diplomacy_l_english.yml:military_access_initiator_extended_desc": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-05T16:57:34",
+        "to": "translated"
+      }
+    ],
+    "diplomacy_l_english.yml:military_access_receiver_desc": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-05T16:57:53",
+        "to": "translated"
       }
     ],
     "diplomacy_l_english.yml:minor_sanctions_relations": [
@@ -60681,6 +60700,26 @@
       "status": "approved",
       "translator": null,
       "ua_hash": "120a332dff4a"
+    },
+    "diplomacy_l_english.yml:military_access_initiator_extended_desc": {
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "6cd8fdf3fff5",
+      "last_modified": "2026-12-05T16:57:34",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "a01cb1bae9bc"
+    },
+    "diplomacy_l_english.yml:military_access_receiver_desc": {
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "68b8b479f15f",
+      "last_modified": "2026-12-05T16:57:53",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "fc8310b413ef"
     },
     "diplomacy_l_english.yml:minor_sanctions_relations": {
       "approved_at": "2026-11-20T18:38:22",
