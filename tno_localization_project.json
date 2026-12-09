@@ -23666,6 +23666,16 @@
         "to": "approved"
       }
     ],
+    "diplomacy_l_english.yml:DIPLOMACY_ASSUME_FACTION_LEADERSHIP_HIGHEST_INFLUENCE": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-09T12:27:39",
+        "to": "approved"
+      }
+    ],
     "diplomacy_l_english.yml:DIPLOMACY_ASSUME_FACTION_LEADERSHIP_INFLUENCE_PROGRESS": [
       {
         "action": "перекладено",
@@ -23789,6 +23799,16 @@
         "from": "translated",
         "note": "",
         "t": "2026-11-20T18:49:12",
+        "to": "approved"
+      }
+    ],
+    "diplomacy_l_english.yml:DIPLOMACY_ASSUME_FACTION_LEADERSHIP_TO_MUCH_INFLUENCE": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-09T12:27:34",
         "to": "approved"
       }
     ],
@@ -28255,6 +28275,24 @@
         "from": "translated",
         "note": "",
         "t": "2026-11-20T18:38:39",
+        "to": "approved"
+      }
+    ],
+    "diplomacy_l_english.yml:cheat_opinion_modifier_bad": [
+      {
+        "action": "перекладено",
+        "by": "person_002",
+        "from": "untranslated",
+        "note": "",
+        "t": "2026-12-09T12:27:01",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-09T12:27:06",
         "to": "approved"
       }
     ],
@@ -57298,6 +57336,18 @@
       "translator": null,
       "ua_hash": "655dadc3a435"
     },
+    "diplomacy_l_english.yml:DIPLOMACY_ASSUME_FACTION_LEADERSHIP_HIGHEST_INFLUENCE": {
+      "approved_at": "2026-12-09T12:27:39",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "b7ded9959e7d",
+      "last_modified": "2026-12-09T12:27:39",
+      "last_reviewed": "2026-12-09T12:27:39",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "6a67ac9a961e"
+    },
     "diplomacy_l_english.yml:DIPLOMACY_ASSUME_FACTION_LEADERSHIP_INFLUENCE_PROGRESS": {
       "approved_at": "2026-11-20T19:00:00",
       "approved_by": "person_002",
@@ -57388,6 +57438,18 @@
       "status": "approved",
       "translator": null,
       "ua_hash": "cd1a41927f3e"
+    },
+    "diplomacy_l_english.yml:DIPLOMACY_ASSUME_FACTION_LEADERSHIP_TO_MUCH_INFLUENCE": {
+      "approved_at": "2026-12-09T12:27:34",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "c41159bb8044",
+      "last_modified": "2026-12-09T12:27:34",
+      "last_reviewed": "2026-12-09T12:27:34",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "3880067a026a"
     },
     "diplomacy_l_english.yml:DIPLOMACY_CALLED_WAR_ALLY": {
       "approved_at": "2026-11-20T11:34:04",
@@ -60576,6 +60638,19 @@
       "status": "approved",
       "translator": null,
       "ua_hash": "09469afa5516"
+    },
+    "diplomacy_l_english.yml:cheat_opinion_modifier_bad": {
+      "approved_at": "2026-12-09T12:27:06",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "05a5da304f6e",
+      "last_modified": "2026-12-09T12:27:06",
+      "last_reviewed": "2026-12-09T12:27:06",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "05a5da304f6e"
     },
     "diplomacy_l_english.yml:cheat_opinion_modifier_good": {
       "approved_at": "2026-11-20T19:32:28",
