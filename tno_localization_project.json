@@ -3964,6 +3964,13 @@
       "manual_status": null,
       "technical_state": "unknown",
       "translators": []
+    },
+    "unit_l_english.yml": {
+      "editors": [],
+      "last_checked": null,
+      "manual_status": null,
+      "technical_state": "unknown",
+      "translators": []
     }
   },
   "glossary": [],
@@ -39112,6 +39119,56 @@
         "t": "2026-11-05T22:58:25",
         "to": "translated"
       }
+    ],
+    "unit_l_english.yml:CLICK_TO_ASSIGN": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-05T20:57:37",
+        "to": "translated"
+      }
+    ],
+    "unit_l_english.yml:corvette": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-05T20:54:30",
+        "to": "translated"
+      }
+    ],
+    "unit_l_english.yml:pony_onhooves_desc": [
+      {
+        "action": "затверджено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-05T20:53:41",
+        "to": "approved"
+      }
+    ],
+    "unit_l_english.yml:pony_ontreads_desc": [
+      {
+        "action": "затверджено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-05T20:53:45",
+        "to": "approved"
+      }
+    ],
+    "unit_l_english.yml:transport_helicopter_company_desc": [
+      {
+        "action": "затверджено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-05T20:54:49",
+        "to": "approved"
+      }
     ]
   },
   "keys": {
@@ -68819,6 +68876,62 @@
       "status": "translated",
       "translator": null,
       "ua_hash": "cec322139621"
+    },
+    "unit_l_english.yml:CLICK_TO_ASSIGN": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "183f0681a8a8",
+      "last_modified": "2026-12-05T20:57:37",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "3834e9731144"
+    },
+    "unit_l_english.yml:corvette": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "5b29c1bd90a1",
+      "last_modified": "2026-12-05T20:54:30",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "011a347c28de"
+    },
+    "unit_l_english.yml:pony_onhooves_desc": {
+      "approved_at": "2026-12-05T20:53:41",
+      "approved_by": "person_001",
+      "editor": null,
+      "en_hash": "8f98e5b7b254",
+      "last_modified": "2026-12-05T20:53:41",
+      "last_reviewed": "2026-12-05T20:53:41",
+      "reviewed_by": "person_001",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "e7e186499359"
+    },
+    "unit_l_english.yml:pony_ontreads_desc": {
+      "approved_at": "2026-12-05T20:53:45",
+      "approved_by": "person_001",
+      "editor": null,
+      "en_hash": "ec57351e8b6a",
+      "last_modified": "2026-12-05T20:53:45",
+      "last_reviewed": "2026-12-05T20:53:45",
+      "reviewed_by": "person_001",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "e7fa77ca3142"
+    },
+    "unit_l_english.yml:transport_helicopter_company_desc": {
+      "approved_at": "2026-12-05T20:54:49",
+      "approved_by": "person_001",
+      "editor": null,
+      "en_hash": "dab7455fb042",
+      "last_modified": "2026-12-05T20:54:49",
+      "last_reviewed": "2026-12-05T20:54:49",
+      "reviewed_by": "person_001",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "432c9ebcd081"
     }
   },
   "notes": {
