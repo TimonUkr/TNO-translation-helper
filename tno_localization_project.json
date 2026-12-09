@@ -4787,6 +4787,36 @@
         "to": "translated"
       }
     ],
+    "TNO_Cultures_l_english.yml:var_nationality.96": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-09T18:22:11",
+        "to": "translated"
+      }
+    ],
+    "TNO_Cultures_l_english.yml:var_nationality.97": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-10T00:27:26",
+        "to": "translated"
+      }
+    ],
+    "TNO_Cultures_l_english.yml:var_nationality.98": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-10T00:27:26",
+        "to": "translated"
+      }
+    ],
     "TNO_Dahomey_l_english.yml:POLITICS_JEAN_BAPTISTE_HACHEME_DESC": [
       {
         "action": "переклад виправлено",
@@ -39852,6 +39882,36 @@
       "status": "translated",
       "translator": null,
       "ua_hash": "68386584f93d"
+    },
+    "TNO_Cultures_l_english.yml:var_nationality.96": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "2c3ab23fba13",
+      "last_modified": "2026-12-09T18:22:11",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "a211275077a3"
+    },
+    "TNO_Cultures_l_english.yml:var_nationality.97": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "2d2629f99789",
+      "last_modified": "2026-12-10T00:27:26",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "3aed1c475e3e"
+    },
+    "TNO_Cultures_l_english.yml:var_nationality.98": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "4aefbab5a398",
+      "last_modified": "2026-12-10T00:27:26",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "199122701c3d"
     },
     "TNO_Dahomey_l_english.yml:POLITICS_JEAN_BAPTISTE_HACHEME_DESC": {
       "author": "person_002",
