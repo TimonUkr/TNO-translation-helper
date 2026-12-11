@@ -15,6 +15,13 @@
       "technical_state": "en_changed",
       "translators": []
     },
+    "TNO_Caribbean_l_english.yml": {
+      "editors": [],
+      "last_checked": null,
+      "manual_status": null,
+      "technical_state": "unknown",
+      "translators": []
+    },
     "TNO_Country_Info_Screen_l_english.yml": {
       "editors": [],
       "last_checked": "2026-12-09T21:02:37",
@@ -71,11 +78,39 @@
       "technical_state": "up_to_date",
       "translators": []
     },
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml": {
+      "editors": [],
+      "last_checked": null,
+      "manual_status": null,
+      "technical_state": "unknown",
+      "translators": []
+    },
+    "TNO_Germany_Speer_l_english.yml": {
+      "editors": [],
+      "last_checked": null,
+      "manual_status": null,
+      "technical_state": "unknown",
+      "translators": []
+    },
+    "TNO_Iran_l_english.yml": {
+      "editors": [],
+      "last_checked": null,
+      "manual_status": null,
+      "technical_state": "unknown",
+      "translators": []
+    },
     "TNO_Japan_PMKaya_l_english.yml": {
       "editors": [],
       "last_checked": "2026-12-09T21:02:37",
       "manual_status": null,
       "technical_state": "up_to_date",
+      "translators": []
+    },
+    "TNO_Laos_l_english.yml": {
+      "editors": [],
+      "last_checked": null,
+      "manual_status": null,
+      "technical_state": "unknown",
       "translators": []
     },
     "TNO_West_Russia_l_english.yml": {
@@ -4234,6 +4269,60 @@
         "to": "approved"
       }
     ],
+    "TNO_Caribbean_l_english.yml:Caribbean_News.2.desc": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T19:01:03",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T19:01:24",
+        "to": "approved"
+      }
+    ],
+    "TNO_Caribbean_l_english.yml:Caribbean_flavor.127.desc": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T18:53:37",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T19:01:21",
+        "to": "approved"
+      }
+    ],
+    "TNO_Caribbean_l_english.yml:Caribbean_flavor.129.desc": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T18:55:47",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T19:01:18",
+        "to": "approved"
+      }
+    ],
     "TNO_Country_Info_Screen_l_english.yml:CountryInfo_Economic_Overview_IRE": [
       {
         "action": "переклад виправлено",
@@ -4251,6 +4340,16 @@
         "from": "translated",
         "note": "",
         "t": "2026-11-14T10:21:24",
+        "to": "translated"
+      }
+    ],
+    "TNO_Country_Info_Screen_l_english.yml:ITA_CountryInfo_Content_desc.3": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T22:33:53",
         "to": "translated"
       }
     ],
@@ -5564,6 +5663,564 @@
         "to": "translated"
       }
     ],
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:GER_SGR_russian_wall_dynamic_modifier": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:11:46",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:11:47",
+        "to": "approved"
+      },
+      {
+        "action": "переклад змінено після «Затверджено»: потрібна повторна перевірка",
+        "by": "person_002",
+        "from": "approved",
+        "note": "",
+        "t": "2026-12-11T20:12:19",
+        "to": "stale"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "stale",
+        "note": "",
+        "t": "2026-12-11T20:12:20",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_ZV_civilian_investment_cost": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:15:19",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_ZV_civilian_investment_cost_blocked": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:15:21",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_ZV_debt_reduction_cost": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:15:11",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_ZV_debt_reduction_cost_blocked": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:15:17",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_ZV_education_investment_cost": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:15:34",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_ZV_education_investment_cost_blocked": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:15:39",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_ZV_infrastructure_investment_cost": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:15:23",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_ZV_infrastructure_investment_cost_blocked": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:15:28",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_ZV_synthoil_investment_desc_cost": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:15:30",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_ZV_synthoil_investment_desc_cost_blocked": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:15:32",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_bessarabia": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:16:07",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:16:08",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_project_colour_green": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:16:19",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:16:20",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_project_colour_red": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:11:21",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_project_monthly_change_tt": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:17:32",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:17:34",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_ranking_gdp_entry": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:16:43",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_ranking_gdp_entry_ZV": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:16:54",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_russian_wall_bottom_text": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:12:51",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:12:53",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_task_cost1": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:15:42",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_l_english.yml:GER_SGR_Deutsche_Forschungsgemeinschaft": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:24:09",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:24:10",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_l_english.yml:GER_SGR_Heer_Dummy_desc": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:36:56",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_l_english.yml:GER_SGR_NetzRAM": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:19:50",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_l_english.yml:GER_SGR_Prussian_Ethos_Dummy_desc": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:36:49",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_l_english.yml:GER_SGR_Reform_Luftwaffe_Dummy_desc": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:36:15",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:36:16",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_l_english.yml:GER_SGR_RfM_established": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:28:43",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_l_english.yml:GER_SGR_RfM_finished": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:28:44",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_l_english.yml:GER_SGR_RfM_militarized": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:19:45",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_l_english.yml:GER_SGR_Woo_Luftwaffe_Dummy_desc": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:33:55",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:33:57",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_l_english.yml:GER_der_neu_hochseeflotte": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:28:48",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_l_english.yml:GER_unsere_meer": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:28:47",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_l_english.yml:SGR_Energiesicherungsgesetz_flag": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:23:46",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:23:47",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_l_english.yml:SGR_der_volkskampf": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:28:45",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_l_english.yml:SGR_mauritius_reunion_operation": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:19:58",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:19:59",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_l_english.yml:SGR_mro_operational_goal": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:20:04",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:20:05",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_l_english.yml:SGR_reichsschutzgruppe": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:28:51",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_l_english.yml:SGR_social_market_1": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:22:18",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:22:20",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_l_english.yml:SGR_social_market_2": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:22:45",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:22:47",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_l_english.yml:SGR_social_market_3": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:23:12",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:23:14",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_l_english.yml:erhardnomics.12.t": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:28:55",
+        "to": "approved"
+      }
+    ],
+    "TNO_Germany_Speer_l_english.yml:speerholland.8.a": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:28:56",
+        "to": "approved"
+      }
+    ],
+    "TNO_Iran_l_english.yml:PER.1.d": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T19:53:54",
+        "to": "approved"
+      }
+    ],
+    "TNO_Iran_l_english.yml:PER.2.d": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T19:53:56",
+        "to": "approved"
+      }
+    ],
+    "TNO_Iran_l_english.yml:PER.3.d": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T19:53:53",
+        "to": "approved"
+      }
+    ],
     "TNO_Japan_PMKaya_l_english.yml:JAP_reach_out_to_farmers_desc": [
       {
         "action": "переклад виправлено",
@@ -5579,6 +6236,24 @@
         "from": "translated",
         "note": "",
         "t": "2026-11-14T22:02:49",
+        "to": "approved"
+      }
+    ],
+    "TNO_Laos_l_english.yml:POLITICS_PHOUI_SANANIKONE_DESC": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:09:08",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T20:09:09",
         "to": "approved"
       }
     ],
@@ -16938,6 +17613,14 @@
         "note": "",
         "t": "2026-10-24T15:25:28",
         "to": "approved"
+      },
+      {
+        "action": "переклад змінено після «Затверджено»: потрібна повторна перевірка",
+        "by": "person_002",
+        "from": "approved",
+        "note": "",
+        "t": "2026-12-11T18:40:52",
+        "to": "stale"
       }
     ],
     "admin_title_l_english.yml:admin_title_textbox_2_admin_region_tt": [
@@ -16976,6 +17659,14 @@
         "note": "",
         "t": "2026-10-24T15:24:41",
         "to": "approved"
+      },
+      {
+        "action": "переклад змінено після «Затверджено»: потрібна повторна перевірка",
+        "by": "person_002",
+        "from": "approved",
+        "note": "",
+        "t": "2026-12-11T18:40:06",
+        "to": "stale"
       }
     ],
     "admin_title_l_english.yml:admin_title_textbox_mapmode_tt": [
@@ -48038,6 +48729,16 @@
         "note": "",
         "t": "2026-11-20T18:41:37",
         "to": "approved"
+      }
+    ],
+    "diplomacy_l_english.yml:DIPLOMACY_ACTION_NEGATIVE_COST_COMPACT": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-11T18:42:18",
+        "to": "translated"
       }
     ],
     "diplomacy_l_english.yml:DIPLOMACY_ACTION_NEGATIVE_COST_COMPACT_FI": [
@@ -79798,6 +80499,45 @@
       "translator": null,
       "ua_hash": "da39a3ee5e6b"
     },
+    "TNO_Caribbean_l_english.yml:Caribbean_News.2.desc": {
+      "approved_at": "2026-12-11T19:01:24",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "6d3b4e5352bd",
+      "last_modified": "2026-12-11T19:01:24",
+      "last_reviewed": "2026-12-11T19:01:24",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "ccd5ab0015ee"
+    },
+    "TNO_Caribbean_l_english.yml:Caribbean_flavor.127.desc": {
+      "approved_at": "2026-12-11T19:01:21",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "1a1ae954e667",
+      "last_modified": "2026-12-11T19:01:21",
+      "last_reviewed": "2026-12-11T19:01:21",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "7024f1de61aa"
+    },
+    "TNO_Caribbean_l_english.yml:Caribbean_flavor.129.desc": {
+      "approved_at": "2026-12-11T19:01:18",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "c5a7b1866717",
+      "last_modified": "2026-12-11T19:01:18",
+      "last_reviewed": "2026-12-11T19:01:18",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "9d891625b595"
+    },
     "TNO_Country_Info_Screen_l_english.yml:CountryInfo_Economic_Overview_IRE": {
       "author": "person_002",
       "editor": null,
@@ -79817,6 +80557,16 @@
       "status": "translated",
       "translator": null,
       "ua_hash": "b16e5fd82822"
+    },
+    "TNO_Country_Info_Screen_l_english.yml:ITA_CountryInfo_Content_desc.3": {
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "80ac806779bf",
+      "last_modified": "2026-12-11T22:33:53",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "885043ef2874"
     },
     "TNO_Cultures_l_english.yml:IBR_independent_basque": {
       "author": "person_001",
@@ -80986,6 +81736,536 @@
       "translator": null,
       "ua_hash": "5e9b8776c31c"
     },
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:GER_SGR_russian_wall_dynamic_modifier": {
+      "approved_at": "2026-12-11T20:12:20",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "3b9b2998447a",
+      "last_modified": "2026-12-11T20:12:20",
+      "last_reviewed": "2026-12-11T20:12:20",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "bed03f83be4f"
+    },
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_ZV_civilian_investment_cost": {
+      "approved_at": "2026-12-11T20:15:19",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "97fc7e0c46c6",
+      "last_modified": "2026-12-11T20:15:19",
+      "last_reviewed": "2026-12-11T20:15:19",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "97fc7e0c46c6"
+    },
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_ZV_civilian_investment_cost_blocked": {
+      "approved_at": "2026-12-11T20:15:21",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "b05022cb75d1",
+      "last_modified": "2026-12-11T20:15:21",
+      "last_reviewed": "2026-12-11T20:15:21",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "b05022cb75d1"
+    },
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_ZV_debt_reduction_cost": {
+      "approved_at": "2026-12-11T20:15:11",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "97fc7e0c46c6",
+      "last_modified": "2026-12-11T20:15:11",
+      "last_reviewed": "2026-12-11T20:15:11",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "97fc7e0c46c6"
+    },
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_ZV_debt_reduction_cost_blocked": {
+      "approved_at": "2026-12-11T20:15:17",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "b05022cb75d1",
+      "last_modified": "2026-12-11T20:15:17",
+      "last_reviewed": "2026-12-11T20:15:17",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "b05022cb75d1"
+    },
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_ZV_education_investment_cost": {
+      "approved_at": "2026-12-11T20:15:34",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "26a25590be02",
+      "last_modified": "2026-12-11T20:15:34",
+      "last_reviewed": "2026-12-11T20:15:34",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "26a25590be02"
+    },
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_ZV_education_investment_cost_blocked": {
+      "approved_at": "2026-12-11T20:15:39",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "51f1ba074c80",
+      "last_modified": "2026-12-11T20:15:39",
+      "last_reviewed": "2026-12-11T20:15:39",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "51f1ba074c80"
+    },
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_ZV_infrastructure_investment_cost": {
+      "approved_at": "2026-12-11T20:15:23",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "133f957491bd",
+      "last_modified": "2026-12-11T20:15:23",
+      "last_reviewed": "2026-12-11T20:15:23",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "133f957491bd"
+    },
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_ZV_infrastructure_investment_cost_blocked": {
+      "approved_at": "2026-12-11T20:15:28",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "ea741c7051e4",
+      "last_modified": "2026-12-11T20:15:28",
+      "last_reviewed": "2026-12-11T20:15:28",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "ea741c7051e4"
+    },
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_ZV_synthoil_investment_desc_cost": {
+      "approved_at": "2026-12-11T20:15:30",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "965af23f7655",
+      "last_modified": "2026-12-11T20:15:30",
+      "last_reviewed": "2026-12-11T20:15:30",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "965af23f7655"
+    },
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_ZV_synthoil_investment_desc_cost_blocked": {
+      "approved_at": "2026-12-11T20:15:32",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "dd83e73bede4",
+      "last_modified": "2026-12-11T20:15:32",
+      "last_reviewed": "2026-12-11T20:15:32",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "dd83e73bede4"
+    },
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_bessarabia": {
+      "approved_at": "2026-12-11T20:16:08",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "132505c50150",
+      "last_modified": "2026-12-11T20:16:08",
+      "last_reviewed": "2026-12-11T20:16:08",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "27324a689b71"
+    },
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_project_colour_green": {
+      "approved_at": "2026-12-11T20:16:20",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "cedcf4ccf3bc",
+      "last_modified": "2026-12-11T20:16:20",
+      "last_reviewed": "2026-12-11T20:16:20",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "a4a877417a12"
+    },
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_project_colour_red": {
+      "approved_at": "2026-12-11T20:11:21",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "ae80821ea8fe",
+      "last_modified": "2026-12-11T20:11:21",
+      "last_reviewed": "2026-12-11T20:11:21",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "ae80821ea8fe"
+    },
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_project_monthly_change_tt": {
+      "approved_at": "2026-12-11T20:17:34",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "5845b61121ab",
+      "last_modified": "2026-12-11T20:17:34",
+      "last_reviewed": "2026-12-11T20:17:34",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "82a76863654c"
+    },
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_ranking_gdp_entry": {
+      "approved_at": "2026-12-11T20:16:43",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "a91fd3dcdf71",
+      "last_modified": "2026-12-11T20:16:43",
+      "last_reviewed": "2026-12-11T20:16:43",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "a91fd3dcdf71"
+    },
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_ranking_gdp_entry_ZV": {
+      "approved_at": "2026-12-11T20:16:54",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "ab03bb2c550e",
+      "last_modified": "2026-12-11T20:16:54",
+      "last_reviewed": "2026-12-11T20:16:54",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "ab03bb2c550e"
+    },
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_russian_wall_bottom_text": {
+      "approved_at": "2026-12-11T20:12:53",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "e588c09fc693",
+      "last_modified": "2026-12-11T20:12:53",
+      "last_reviewed": "2026-12-11T20:12:53",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "593a10d31a3e"
+    },
+    "TNO_Germany_Speer_EconomicGUI_l_english.yml:SGR_task_cost1": {
+      "approved_at": "2026-12-11T20:15:42",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "5387d64c5cdb",
+      "last_modified": "2026-12-11T20:15:42",
+      "last_reviewed": "2026-12-11T20:15:42",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "5387d64c5cdb"
+    },
+    "TNO_Germany_Speer_l_english.yml:GER_SGR_Deutsche_Forschungsgemeinschaft": {
+      "approved_at": "2026-12-11T20:24:10",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "6f44b1dcce45",
+      "last_modified": "2026-12-11T20:24:10",
+      "last_reviewed": "2026-12-11T20:24:10",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "089ecb0eee3b"
+    },
+    "TNO_Germany_Speer_l_english.yml:GER_SGR_Heer_Dummy_desc": {
+      "approved_at": "2026-12-11T20:36:56",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "6adebb52b3be",
+      "last_modified": "2026-12-11T20:36:56",
+      "last_reviewed": "2026-12-11T20:36:56",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "7e7ecb8c78ac"
+    },
+    "TNO_Germany_Speer_l_english.yml:GER_SGR_NetzRAM": {
+      "approved_at": "2026-12-11T20:19:50",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "5e57e3767215",
+      "last_modified": "2026-12-11T20:19:50",
+      "last_reviewed": "2026-12-11T20:19:50",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "5e57e3767215"
+    },
+    "TNO_Germany_Speer_l_english.yml:GER_SGR_Prussian_Ethos_Dummy_desc": {
+      "approved_at": "2026-12-11T20:36:49",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "d65bf2de5b30",
+      "last_modified": "2026-12-11T20:36:49",
+      "last_reviewed": "2026-12-11T20:36:49",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "00365576fe74"
+    },
+    "TNO_Germany_Speer_l_english.yml:GER_SGR_Reform_Luftwaffe_Dummy_desc": {
+      "approved_at": "2026-12-11T20:36:16",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "0c4989c12cfc",
+      "last_modified": "2026-12-11T20:36:16",
+      "last_reviewed": "2026-12-11T20:36:16",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "c5e9466457a0"
+    },
+    "TNO_Germany_Speer_l_english.yml:GER_SGR_RfM_established": {
+      "approved_at": "2026-12-11T20:28:43",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "7b710ed66b05",
+      "last_modified": "2026-12-11T20:28:43",
+      "last_reviewed": "2026-12-11T20:28:43",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "7b710ed66b05"
+    },
+    "TNO_Germany_Speer_l_english.yml:GER_SGR_RfM_finished": {
+      "approved_at": "2026-12-11T20:28:44",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "7b710ed66b05",
+      "last_modified": "2026-12-11T20:28:44",
+      "last_reviewed": "2026-12-11T20:28:44",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "7b710ed66b05"
+    },
+    "TNO_Germany_Speer_l_english.yml:GER_SGR_RfM_militarized": {
+      "approved_at": "2026-12-11T20:19:45",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "7b710ed66b05",
+      "last_modified": "2026-12-11T20:19:45",
+      "last_reviewed": "2026-12-11T20:19:45",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "7b710ed66b05"
+    },
+    "TNO_Germany_Speer_l_english.yml:GER_SGR_Woo_Luftwaffe_Dummy_desc": {
+      "approved_at": "2026-12-11T20:33:57",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "9c545c48f197",
+      "last_modified": "2026-12-11T20:33:57",
+      "last_reviewed": "2026-12-11T20:33:57",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "874f8043c76b"
+    },
+    "TNO_Germany_Speer_l_english.yml:GER_der_neu_hochseeflotte": {
+      "approved_at": "2026-12-11T20:28:48",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "970781aec1ce",
+      "last_modified": "2026-12-11T20:28:48",
+      "last_reviewed": "2026-12-11T20:28:48",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "970781aec1ce"
+    },
+    "TNO_Germany_Speer_l_english.yml:GER_unsere_meer": {
+      "approved_at": "2026-12-11T20:28:47",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "9dc5e1b06386",
+      "last_modified": "2026-12-11T20:28:47",
+      "last_reviewed": "2026-12-11T20:28:47",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "9dc5e1b06386"
+    },
+    "TNO_Germany_Speer_l_english.yml:SGR_Energiesicherungsgesetz_flag": {
+      "approved_at": "2026-12-11T20:23:47",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "4a4b84c7ea03",
+      "last_modified": "2026-12-11T20:23:47",
+      "last_reviewed": "2026-12-11T20:23:47",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "63873b92ea6d"
+    },
+    "TNO_Germany_Speer_l_english.yml:SGR_der_volkskampf": {
+      "approved_at": "2026-12-11T20:28:45",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "9ae2317b2216",
+      "last_modified": "2026-12-11T20:28:45",
+      "last_reviewed": "2026-12-11T20:28:45",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "9ae2317b2216"
+    },
+    "TNO_Germany_Speer_l_english.yml:SGR_mauritius_reunion_operation": {
+      "approved_at": "2026-12-11T20:19:59",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "f59aa22db84d",
+      "last_modified": "2026-12-11T20:19:59",
+      "last_reviewed": "2026-12-11T20:19:59",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "306637cfcee5"
+    },
+    "TNO_Germany_Speer_l_english.yml:SGR_mro_operational_goal": {
+      "approved_at": "2026-12-11T20:20:05",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "f59aa22db84d",
+      "last_modified": "2026-12-11T20:20:05",
+      "last_reviewed": "2026-12-11T20:20:05",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "306637cfcee5"
+    },
+    "TNO_Germany_Speer_l_english.yml:SGR_reichsschutzgruppe": {
+      "approved_at": "2026-12-11T20:28:51",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "7a51cbacb2ae",
+      "last_modified": "2026-12-11T20:28:51",
+      "last_reviewed": "2026-12-11T20:28:51",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "7a51cbacb2ae"
+    },
+    "TNO_Germany_Speer_l_english.yml:SGR_social_market_1": {
+      "approved_at": "2026-12-11T20:22:20",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "42be964476df",
+      "last_modified": "2026-12-11T20:22:20",
+      "last_reviewed": "2026-12-11T20:22:20",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "b789ed84a0d2"
+    },
+    "TNO_Germany_Speer_l_english.yml:SGR_social_market_2": {
+      "approved_at": "2026-12-11T20:22:47",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "2363198e7308",
+      "last_modified": "2026-12-11T20:22:47",
+      "last_reviewed": "2026-12-11T20:22:47",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "a307e4f7eeb5"
+    },
+    "TNO_Germany_Speer_l_english.yml:SGR_social_market_3": {
+      "approved_at": "2026-12-11T20:23:14",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "edacd2ee63ad",
+      "last_modified": "2026-12-11T20:23:14",
+      "last_reviewed": "2026-12-11T20:23:14",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "0024e9ebf4b2"
+    },
+    "TNO_Germany_Speer_l_english.yml:erhardnomics.12.t": {
+      "approved_at": "2026-12-11T20:28:55",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "7b7f92792790",
+      "last_modified": "2026-12-11T20:28:55",
+      "last_reviewed": "2026-12-11T20:28:55",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "7b7f92792790"
+    },
+    "TNO_Germany_Speer_l_english.yml:speerholland.8.a": {
+      "approved_at": "2026-12-11T20:28:56",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "4cded50607c3",
+      "last_modified": "2026-12-11T20:28:56",
+      "last_reviewed": "2026-12-11T20:28:56",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "4cded50607c3"
+    },
+    "TNO_Iran_l_english.yml:PER.1.d": {
+      "approved_at": "2026-12-11T19:53:54",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "00a22930e3bb",
+      "last_modified": "2026-12-11T19:53:54",
+      "last_reviewed": "2026-12-11T19:53:54",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "00a22930e3bb"
+    },
+    "TNO_Iran_l_english.yml:PER.2.d": {
+      "approved_at": "2026-12-11T19:53:56",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "00a22930e3bb",
+      "last_modified": "2026-12-11T19:53:56",
+      "last_reviewed": "2026-12-11T19:53:56",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "00a22930e3bb"
+    },
+    "TNO_Iran_l_english.yml:PER.3.d": {
+      "approved_at": "2026-12-11T19:53:53",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "00a22930e3bb",
+      "last_modified": "2026-12-11T19:53:53",
+      "last_reviewed": "2026-12-11T19:53:53",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "00a22930e3bb"
+    },
     "TNO_Japan_PMKaya_l_english.yml:JAP_reach_out_to_farmers_desc": {
       "approved_at": "2026-11-14T22:02:49",
       "approved_by": "person_002",
@@ -80998,6 +82278,19 @@
       "status": "approved",
       "translator": null,
       "ua_hash": "4fec339c5c5a"
+    },
+    "TNO_Laos_l_english.yml:POLITICS_PHOUI_SANANIKONE_DESC": {
+      "approved_at": "2026-12-11T20:09:09",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "249be5a2ae9c",
+      "last_modified": "2026-12-11T20:09:09",
+      "last_reviewed": "2026-12-11T20:09:09",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "70ac42d3d2af"
     },
     "TNO_West_Russia_l_english.yml:WRS_fascism_party": {
       "author": "person_002",
@@ -126956,6 +128249,16 @@
       "status": "approved",
       "translator": null,
       "ua_hash": "276393cc167b"
+    },
+    "diplomacy_l_english.yml:DIPLOMACY_ACTION_NEGATIVE_COST_COMPACT": {
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "1d0ab1c8692a",
+      "last_modified": "2026-12-11T18:42:18",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "218d97aff98c"
     },
     "diplomacy_l_english.yml:DIPLOMACY_ACTION_NEGATIVE_COST_COMPACT_FI": {
       "approved_at": "2026-11-20T16:23:20",
