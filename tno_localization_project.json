@@ -4997,6 +4997,16 @@
         "to": "translated"
       }
     ],
+    "TNO_Cultures_l_english.yml:var_nationality.99": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-13T00:03:18",
+        "to": "translated"
+      }
+    ],
     "TNO_Dahomey_l_english.yml:POLITICS_JEAN_BAPTISTE_HACHEME_DESC": [
       {
         "action": "переклад виправлено",
@@ -81115,6 +81125,16 @@
       "status": "translated",
       "translator": null,
       "ua_hash": "cfee154c332d"
+    },
+    "TNO_Cultures_l_english.yml:var_nationality.99": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "fd0d532f38fc",
+      "last_modified": "2026-12-13T00:03:18",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "15699ac42efb"
     },
     "TNO_Dahomey_l_english.yml:POLITICS_JEAN_BAPTISTE_HACHEME_DESC": {
       "author": "person_002",
