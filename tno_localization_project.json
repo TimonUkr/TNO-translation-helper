@@ -5045,6 +5045,14 @@
         "note": "",
         "t": "2026-12-10T14:53:49",
         "to": "translated"
+      },
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T15:57:50",
+        "to": "translated"
       }
     ],
     "TNO_Dahomey_l_english.yml:POLITICS_JEAN_BAPTISTE_HACHEME_DESC": [
@@ -81902,11 +81910,11 @@
       "author": "person_001",
       "editor": null,
       "en_hash": "4aefbab5a398",
-      "last_modified": "2026-12-10T14:53:49",
+      "last_modified": "2026-12-12T15:57:50",
       "last_reviewed": null,
       "status": "translated",
       "translator": null,
-      "ua_hash": "a10ee04db097"
+      "ua_hash": "cfee154c332d"
     },
     "TNO_Dahomey_l_english.yml:POLITICS_JEAN_BAPTISTE_HACHEME_DESC": {
       "author": "person_002",
