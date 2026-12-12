@@ -148,6 +148,20 @@
       "technical_state": "unknown",
       "translators": []
     },
+    "TNO_Suriname_l_english.yml": {
+      "editors": [],
+      "last_checked": null,
+      "manual_status": null,
+      "technical_state": "unknown",
+      "translators": []
+    },
+    "TNO_Tyumen_l_english.yml": {
+      "editors": [],
+      "last_checked": null,
+      "manual_status": null,
+      "technical_state": "unknown",
+      "translators": []
+    },
     "TNO_UkrainianNationalState_l_english.yml": {
       "editors": [],
       "last_checked": null,
@@ -4108,6 +4122,13 @@
       "technical_state": "up_to_date",
       "translators": []
     },
+    "triggers_l_english.yml": {
+      "editors": [],
+      "last_checked": null,
+      "manual_status": null,
+      "technical_state": "unknown",
+      "translators": []
+    },
     "unit_l_english.yml": {
       "editors": [],
       "last_checked": "2026-12-09T21:02:39",
@@ -6961,6 +6982,322 @@
         "note": "",
         "t": "2026-12-12T21:49:50",
         "to": "translated"
+      }
+    ],
+    "TNO_Suriname_l_english.yml:SUR_ARP_VHP": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:25:10",
+        "to": "translated"
+      }
+    ],
+    "TNO_Suriname_l_english.yml:SUR_PNR": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:19:54",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:19:55",
+        "to": "approved"
+      }
+    ],
+    "TNO_Suriname_l_english.yml:SUR_SDAP_NPS_VHP": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:22:39",
+        "to": "translated"
+      },
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:23:48",
+        "to": "translated"
+      }
+    ],
+    "TNO_Suriname_l_english.yml:SUR_VHP2": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:21:31",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:21:32",
+        "to": "approved"
+      },
+      {
+        "action": "переклад змінено після «Затверджено»: потрібна повторна перевірка",
+        "by": "person_002",
+        "from": "approved",
+        "note": "",
+        "t": "2026-12-12T22:23:48",
+        "to": "stale"
+      }
+    ],
+    "TNO_Suriname_l_english.yml:SUR_VHP3": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:21:36",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:21:37",
+        "to": "approved"
+      },
+      {
+        "action": "переклад змінено після «Затверджено»: потрібна повторна перевірка",
+        "by": "person_002",
+        "from": "approved",
+        "note": "",
+        "t": "2026-12-12T22:23:48",
+        "to": "stale"
+      }
+    ],
+    "TNO_Suriname_l_english.yml:SUR_VHP_NPS_SDAP": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:25:10",
+        "to": "translated"
+      }
+    ],
+    "TNO_Suriname_l_english.yml:SUR_conservatism_1_party": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:20:52",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:20:54",
+        "to": "approved"
+      }
+    ],
+    "TNO_Suriname_l_english.yml:SUR_conservatism_party": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:20:29",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:20:31",
+        "to": "approved"
+      }
+    ],
+    "TNO_Suriname_l_english.yml:SUR_liberal_conservatism_party": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:21:27",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:21:28",
+        "to": "approved"
+      }
+    ],
+    "TNO_Suriname_l_english.yml:SUR_liberalism_1_party": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:21:21",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:21:22",
+        "to": "approved"
+      }
+    ],
+    "TNO_Suriname_l_english.yml:SUR_liberalism_2_party": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:19:14",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:19:15",
+        "to": "approved"
+      }
+    ],
+    "TNO_Suriname_l_english.yml:SUR_liberalism_party": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:21:08",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:21:09",
+        "to": "approved"
+      }
+    ],
+    "TNO_Suriname_l_english.yml:SUR_paternalism_1_party": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:20:09",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:20:11",
+        "to": "approved"
+      }
+    ],
+    "TNO_Suriname_l_english.yml:SUR_progressivism_1_party": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:19:46",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:19:48",
+        "to": "approved"
+      }
+    ],
+    "TNO_Suriname_l_english.yml:SUR_progressivism_2_party": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:19:28",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:19:29",
+        "to": "approved"
+      }
+    ],
+    "TNO_Suriname_l_english.yml:SUR_progressivism_party": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:19:22",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:19:23",
+        "to": "approved"
+      }
+    ],
+    "TNO_Tyumen_l_english.yml:TYM_fyp_expand_heavy_armaments_industry": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:13:25",
+        "to": "translated"
+      },
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:13:54",
+        "to": "translated"
+      }
+    ],
+    "TNO_UkrainianNationalState_l_english.yml:BOV_Klyachkivsky_buildup.1.t": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:06:49",
+        "to": "approved"
       }
     ],
     "TNO_UkrainianNationalState_l_english.yml:BOV_Shukhevych_buildup.121.a": [
@@ -81029,6 +81366,46 @@
         "to": "translated"
       }
     ],
+    "triggers_l_english.yml:TRIGGER_HAS_CORE_OCCUPATION_MODIFIER": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:11:29",
+        "to": "translated"
+      }
+    ],
+    "triggers_l_english.yml:TRIGGER_HAS_NOT_CORE_OCCUPATION_MODIFIER": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:11:29",
+        "to": "translated"
+      }
+    ],
+    "triggers_l_english.yml:TRIGGER_HAS_NOT_OCCUPATION_MODIFIER": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:11:29",
+        "to": "translated"
+      }
+    ],
+    "triggers_l_english.yml:TRIGGER_HAS_OCCUPATION_MODIFIER": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T22:11:29",
+        "to": "translated"
+      }
+    ],
     "unit_l_english.yml:ATTRITION_LOOSE_EQ_ENTRY": [
       {
         "action": "переклад виправлено",
@@ -83726,6 +84103,227 @@
       "status": "translated",
       "translator": null,
       "ua_hash": "60eb9c4869de"
+    },
+    "TNO_Suriname_l_english.yml:SUR_ARP_VHP": {
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "f24c3fea1502",
+      "last_modified": "2026-12-12T22:25:10",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "c6112d81f24d"
+    },
+    "TNO_Suriname_l_english.yml:SUR_PNR": {
+      "approved_at": "2026-12-12T22:19:55",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "6871cff83dcf",
+      "last_modified": "2026-12-12T22:19:55",
+      "last_reviewed": "2026-12-12T22:19:55",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "8aab3a54d559"
+    },
+    "TNO_Suriname_l_english.yml:SUR_SDAP_NPS_VHP": {
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "e6089bf272f5",
+      "last_modified": "2026-12-12T22:23:48",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "bd049d6aea88"
+    },
+    "TNO_Suriname_l_english.yml:SUR_VHP2": {
+      "approved_at": "2026-12-12T22:21:32",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "b9450c6a38d9",
+      "last_modified": "2026-12-12T22:21:32",
+      "last_reviewed": "2026-12-12T22:21:32",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "ddcce1cd5ace"
+    },
+    "TNO_Suriname_l_english.yml:SUR_VHP3": {
+      "approved_at": "2026-12-12T22:21:37",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "b9450c6a38d9",
+      "last_modified": "2026-12-12T22:21:37",
+      "last_reviewed": "2026-12-12T22:21:37",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "ddcce1cd5ace"
+    },
+    "TNO_Suriname_l_english.yml:SUR_VHP_NPS_SDAP": {
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "fe8f33742218",
+      "last_modified": "2026-12-12T22:25:10",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "f0c41a401ec4"
+    },
+    "TNO_Suriname_l_english.yml:SUR_conservatism_1_party": {
+      "approved_at": "2026-12-12T22:20:54",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "991698f837f9",
+      "last_modified": "2026-12-12T22:20:54",
+      "last_reviewed": "2026-12-12T22:20:54",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "320b8873ced1"
+    },
+    "TNO_Suriname_l_english.yml:SUR_conservatism_party": {
+      "approved_at": "2026-12-12T22:20:31",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "67ffafc30c6b",
+      "last_modified": "2026-12-12T22:20:31",
+      "last_reviewed": "2026-12-12T22:20:31",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "8f048eff8d28"
+    },
+    "TNO_Suriname_l_english.yml:SUR_liberal_conservatism_party": {
+      "approved_at": "2026-12-12T22:21:28",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "b9450c6a38d9",
+      "last_modified": "2026-12-12T22:21:28",
+      "last_reviewed": "2026-12-12T22:21:28",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "ddcce1cd5ace"
+    },
+    "TNO_Suriname_l_english.yml:SUR_liberalism_1_party": {
+      "approved_at": "2026-12-12T22:21:22",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "b9450c6a38d9",
+      "last_modified": "2026-12-12T22:21:22",
+      "last_reviewed": "2026-12-12T22:21:22",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "ddcce1cd5ace"
+    },
+    "TNO_Suriname_l_english.yml:SUR_liberalism_2_party": {
+      "approved_at": "2026-12-12T22:19:15",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "9f2059fa4172",
+      "last_modified": "2026-12-12T22:19:15",
+      "last_reviewed": "2026-12-12T22:19:15",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "537bd454664c"
+    },
+    "TNO_Suriname_l_english.yml:SUR_liberalism_party": {
+      "approved_at": "2026-12-12T22:21:09",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "fda2762a961d",
+      "last_modified": "2026-12-12T22:21:09",
+      "last_reviewed": "2026-12-12T22:21:09",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "0ba3d7a22875"
+    },
+    "TNO_Suriname_l_english.yml:SUR_paternalism_1_party": {
+      "approved_at": "2026-12-12T22:20:11",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "0fbb7f7297d5",
+      "last_modified": "2026-12-12T22:20:11",
+      "last_reviewed": "2026-12-12T22:20:11",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "bf2b1e2932b5"
+    },
+    "TNO_Suriname_l_english.yml:SUR_progressivism_1_party": {
+      "approved_at": "2026-12-12T22:19:48",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "2e54c419ecaf",
+      "last_modified": "2026-12-12T22:19:48",
+      "last_reviewed": "2026-12-12T22:19:48",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "b17bafc98817"
+    },
+    "TNO_Suriname_l_english.yml:SUR_progressivism_2_party": {
+      "approved_at": "2026-12-12T22:19:29",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "ee87605819d8",
+      "last_modified": "2026-12-12T22:19:29",
+      "last_reviewed": "2026-12-12T22:19:29",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "90ee59853488"
+    },
+    "TNO_Suriname_l_english.yml:SUR_progressivism_party": {
+      "approved_at": "2026-12-12T22:19:23",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "ee87605819d8",
+      "last_modified": "2026-12-12T22:19:23",
+      "last_reviewed": "2026-12-12T22:19:23",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "90ee59853488"
+    },
+    "TNO_Tyumen_l_english.yml:TYM_fyp_expand_heavy_armaments_industry": {
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "1f6ca6529b1d",
+      "last_modified": "2026-12-12T22:13:54",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "521c8d98463c"
+    },
+    "TNO_UkrainianNationalState_l_english.yml:BOV_Klyachkivsky_buildup.1.t": {
+      "approved_at": "2026-12-12T22:06:49",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "efc0a03e2b0b",
+      "last_modified": "2026-12-12T22:06:49",
+      "last_reviewed": "2026-12-12T22:06:49",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "efc0a03e2b0b"
     },
     "TNO_UkrainianNationalState_l_english.yml:BOV_Shukhevych_buildup.121.a": {
       "approved_at": "2026-12-11T22:35:35",
@@ -160073,6 +160671,46 @@
       "status": "translated",
       "translator": null,
       "ua_hash": "cec322139621"
+    },
+    "triggers_l_english.yml:TRIGGER_HAS_CORE_OCCUPATION_MODIFIER": {
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "7e51c82a45f8",
+      "last_modified": "2026-12-12T22:11:29",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "348f38f25ecd"
+    },
+    "triggers_l_english.yml:TRIGGER_HAS_NOT_CORE_OCCUPATION_MODIFIER": {
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "387ae065b5bd",
+      "last_modified": "2026-12-12T22:11:29",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "3f6d1ac61b05"
+    },
+    "triggers_l_english.yml:TRIGGER_HAS_NOT_OCCUPATION_MODIFIER": {
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "bc4599e1d3f5",
+      "last_modified": "2026-12-12T22:11:29",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "a7be69045038"
+    },
+    "triggers_l_english.yml:TRIGGER_HAS_OCCUPATION_MODIFIER": {
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "f98f76616a0d",
+      "last_modified": "2026-12-12T22:11:29",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "dc73bf93e5e6"
     },
     "unit_l_english.yml:ATTRITION_LOOSE_EQ_ENTRY": {
       "approved_at": "2026-12-09T23:51:23",
