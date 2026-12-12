@@ -15,6 +15,13 @@
       "technical_state": "en_changed",
       "translators": []
     },
+    "TNO_Asturias_l_english.yml": {
+      "editors": [],
+      "last_checked": null,
+      "manual_status": null,
+      "technical_state": "unknown",
+      "translators": []
+    },
     "TNO_Caribbean_l_english.yml": {
       "editors": [],
       "last_checked": null,
@@ -128,6 +135,13 @@
       "translators": []
     },
     "TNO_Laos_l_english.yml": {
+      "editors": [],
+      "last_checked": null,
+      "manual_status": null,
+      "technical_state": "unknown",
+      "translators": []
+    },
+    "TNO_Modifiers_l_english.yml": {
       "editors": [],
       "last_checked": null,
       "manual_status": null,
@@ -4297,6 +4311,36 @@
         "to": "approved"
       }
     ],
+    "TNO_Asturias_l_english.yml:TBA_fascism_2_party": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T21:43:44",
+        "to": "translated"
+      }
+    ],
+    "TNO_Asturias_l_english.yml:TBA_fascism_party": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T21:43:44",
+        "to": "translated"
+      }
+    ],
+    "TNO_Asturias_l_english.yml:TBA_venceremos": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T21:43:35",
+        "to": "approved"
+      }
+    ],
     "TNO_Caribbean_l_english.yml:Caribbean_News.2.desc": [
       {
         "action": "переклад виправлено",
@@ -6853,6 +6897,16 @@
         "to": "approved"
       }
     ],
+    "TNO_Laos_l_english.yml:LAO_Legacy_of_Operation_Issara_Unmitigated": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T21:41:55",
+        "to": "approved"
+      }
+    ],
     "TNO_Laos_l_english.yml:POLITICS_PHOUI_SANANIKONE_DESC": [
       {
         "action": "переклад виправлено",
@@ -6869,6 +6923,44 @@
         "note": "",
         "t": "2026-12-11T20:09:09",
         "to": "approved"
+      }
+    ],
+    "TNO_Modifiers_l_english.yml:monetization_inflation_rate_modifier": [
+      {
+        "action": "перекладено",
+        "by": "person_002",
+        "from": "untranslated",
+        "note": "",
+        "t": "2026-12-12T21:50:30",
+        "to": "translated"
+      },
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T21:50:35",
+        "to": "approved"
+      }
+    ],
+    "TNO_Modifiers_l_english.yml:poverty_monthly_rate": [
+      {
+        "action": "затверджено",
+        "by": "person_002",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-12T21:44:06",
+        "to": "approved"
+      }
+    ],
+    "TNO_Modifiers_l_english.yml:schools_PE_modifier": [
+      {
+        "action": "перекладено",
+        "by": "person_002",
+        "from": "untranslated",
+        "note": "",
+        "t": "2026-12-12T21:49:50",
+        "to": "translated"
       }
     ],
     "TNO_UkrainianNationalState_l_english.yml:BOV_Shukhevych_buildup.121.a": [
@@ -81271,6 +81363,38 @@
       "translator": null,
       "ua_hash": "da39a3ee5e6b"
     },
+    "TNO_Asturias_l_english.yml:TBA_fascism_2_party": {
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "adca1294358f",
+      "last_modified": "2026-12-12T21:43:44",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "c6f040310614"
+    },
+    "TNO_Asturias_l_english.yml:TBA_fascism_party": {
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "ff1575700b58",
+      "last_modified": "2026-12-12T21:43:44",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "de00db7a93b9"
+    },
+    "TNO_Asturias_l_english.yml:TBA_venceremos": {
+      "approved_at": "2026-12-12T21:43:35",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "7d51e40ae581",
+      "last_modified": "2026-12-12T21:43:35",
+      "last_reviewed": "2026-12-12T21:43:35",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "7d51e40ae581"
+    },
     "TNO_Caribbean_l_english.yml:Caribbean_News.2.desc": {
       "approved_at": "2026-12-11T19:01:24",
       "approved_by": "person_002",
@@ -83543,6 +83667,18 @@
       "translator": null,
       "ua_hash": "4fec339c5c5a"
     },
+    "TNO_Laos_l_english.yml:LAO_Legacy_of_Operation_Issara_Unmitigated": {
+      "approved_at": "2026-12-12T21:41:55",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "f271cfc707a1",
+      "last_modified": "2026-12-12T21:41:55",
+      "last_reviewed": "2026-12-12T21:41:55",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "cf0670b63eca"
+    },
     "TNO_Laos_l_english.yml:POLITICS_PHOUI_SANANIKONE_DESC": {
       "approved_at": "2026-12-11T20:09:09",
       "approved_by": "person_002",
@@ -83555,6 +83691,41 @@
       "status": "approved",
       "translator": null,
       "ua_hash": "70ac42d3d2af"
+    },
+    "TNO_Modifiers_l_english.yml:monetization_inflation_rate_modifier": {
+      "approved_at": "2026-12-12T21:50:35",
+      "approved_by": "person_002",
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "e0eccccc420b",
+      "last_modified": "2026-12-12T21:50:35",
+      "last_reviewed": "2026-12-12T21:50:35",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "2ed209484721"
+    },
+    "TNO_Modifiers_l_english.yml:poverty_monthly_rate": {
+      "approved_at": "2026-12-12T21:44:06",
+      "approved_by": "person_002",
+      "editor": null,
+      "en_hash": "b1c870e9613b",
+      "last_modified": "2026-12-12T21:44:06",
+      "last_reviewed": "2026-12-12T21:44:06",
+      "reviewed_by": "person_002",
+      "status": "approved",
+      "translator": null,
+      "ua_hash": "8960c31ee7b5"
+    },
+    "TNO_Modifiers_l_english.yml:schools_PE_modifier": {
+      "author": "person_002",
+      "editor": null,
+      "en_hash": "339d173a91a0",
+      "last_modified": "2026-12-12T21:49:50",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "60eb9c4869de"
     },
     "TNO_UkrainianNationalState_l_english.yml:BOV_Shukhevych_buildup.121.a": {
       "approved_at": "2026-12-11T22:35:35",
