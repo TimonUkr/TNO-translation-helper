@@ -4598,6 +4598,46 @@
         "to": "translated"
       }
     ],
+    "TNO_Cultures_l_english.yml:var_nationality.100": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-13T23:10:06",
+        "to": "translated"
+      }
+    ],
+    "TNO_Cultures_l_english.yml:var_nationality.101": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-13T23:10:06",
+        "to": "translated"
+      }
+    ],
+    "TNO_Cultures_l_english.yml:var_nationality.102": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-13T23:10:06",
+        "to": "translated"
+      }
+    ],
+    "TNO_Cultures_l_english.yml:var_nationality.103": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-13T23:10:06",
+        "to": "translated"
+      }
+    ],
     "TNO_Cultures_l_english.yml:var_nationality.12": [
       {
         "action": "переклад виправлено",
@@ -81976,6 +82016,46 @@
       "status": "translated",
       "translator": null,
       "ua_hash": "4c1450017c64"
+    },
+    "TNO_Cultures_l_english.yml:var_nationality.100": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "f2ee7373078c",
+      "last_modified": "2026-12-13T23:10:06",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "ff979c09df6b"
+    },
+    "TNO_Cultures_l_english.yml:var_nationality.101": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "b7877fcba6e9",
+      "last_modified": "2026-12-13T23:10:06",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "3c05cb8b87ed"
+    },
+    "TNO_Cultures_l_english.yml:var_nationality.102": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "0da4f3f15128",
+      "last_modified": "2026-12-13T23:10:06",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "c7894586fd01"
+    },
+    "TNO_Cultures_l_english.yml:var_nationality.103": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "26e138daf348",
+      "last_modified": "2026-12-13T23:10:06",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "83dc6bb0ed4e"
     },
     "TNO_Cultures_l_english.yml:var_nationality.12": {
       "author": "person_001",
