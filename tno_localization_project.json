@@ -4638,6 +4638,16 @@
         "to": "translated"
       }
     ],
+    "TNO_Cultures_l_english.yml:var_nationality.104": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-24T00:13:57",
+        "to": "translated"
+      }
+    ],
     "TNO_Cultures_l_english.yml:var_nationality.12": [
       {
         "action": "переклад виправлено",
@@ -82056,6 +82066,16 @@
       "status": "translated",
       "translator": null,
       "ua_hash": "83dc6bb0ed4e"
+    },
+    "TNO_Cultures_l_english.yml:var_nationality.104": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "8af36d53d253",
+      "last_modified": "2026-12-24T00:13:57",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "a70d9d23cce0"
     },
     "TNO_Cultures_l_english.yml:var_nationality.12": {
       "author": "person_001",
