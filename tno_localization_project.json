@@ -4656,6 +4656,34 @@
         "note": "",
         "t": "2026-12-24T13:13:19",
         "to": "translated"
+      },
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-25T13:38:32",
+        "to": "translated"
+      }
+    ],
+    "TNO_Cultures_l_english.yml:var_nationality.106": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-25T23:51:50",
+        "to": "translated"
+      }
+    ],
+    "TNO_Cultures_l_english.yml:var_nationality.107": [
+      {
+        "action": "переклад виправлено",
+        "by": "person_001",
+        "from": "translated",
+        "note": "",
+        "t": "2026-12-25T23:51:50",
+        "to": "translated"
       }
     ],
     "TNO_Cultures_l_english.yml:var_nationality.12": [
@@ -82091,11 +82119,31 @@
       "author": "person_001",
       "editor": null,
       "en_hash": "921edd290743",
-      "last_modified": "2026-12-24T13:13:19",
+      "last_modified": "2026-12-25T13:38:32",
       "last_reviewed": null,
       "status": "translated",
       "translator": null,
-      "ua_hash": "4d5796dafc4b"
+      "ua_hash": "e8fbe0614f05"
+    },
+    "TNO_Cultures_l_english.yml:var_nationality.106": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "c0d92239b6de",
+      "last_modified": "2026-12-25T23:51:50",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "febc3b06c89b"
+    },
+    "TNO_Cultures_l_english.yml:var_nationality.107": {
+      "author": "person_001",
+      "editor": null,
+      "en_hash": "22690790c2e3",
+      "last_modified": "2026-12-25T23:51:50",
+      "last_reviewed": null,
+      "status": "translated",
+      "translator": null,
+      "ua_hash": "7c83c09a7dbf"
     },
     "TNO_Cultures_l_english.yml:var_nationality.12": {
       "author": "person_001",
